@@ -47,6 +47,11 @@ main{padding:10px 20px 40px;color:#fff}
 .card .n{font-size:15px}.card .a{font-family:Georama;font-weight:900;font-size:25px;line-height:1;text-transform:uppercase}
 .card .l{font-size:13px;opacity:.75;letter-spacing:1px;margin-top:3px;text-transform:uppercase}
 @media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{height:250px}.card .num{font-size:120px}.card .a{font-size:18px}.card .n,.card .l{font-size:12px}.card .t{padding:40px 10px 10px}}
+.ct{max-width:1180px;margin:10px auto 0;padding:0 0 40px}
+.ct .grid4{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.ct .p{display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#0b4aa0,#042859);border-radius:14px;padding:16px}
+.ct .i{width:56px;height:56px;flex:none;border-radius:50%;background:#fff;color:#042859;display:flex;align-items:center;justify-content:center;font-family:Georama;font-weight:900;font-size:20px}
+.ct .a{font-family:Georama;font-weight:900;font-size:18px;text-transform:uppercase;line-height:1.05}.ct .r{font-size:14px;opacity:.8}
 .empty{padding:40px 0;text-align:center;opacity:.7}
 footer{background:#01142e;color:#fff;text-align:center;padding:22px;font-family:Georama;letter-spacing:2px;font-size:13px}
 </style>
@@ -60,7 +65,7 @@ footer{background:#01142e;color:#fff;text-align:center;padding:22px;font-family:
     <div class="chips" id="chips"></div>
   </div>
 </div></header>
-<main><div class="in" id="grid"></div><p class="empty" id="empty" hidden>No encontramos a nadie con ese nombre.</p></main>
+<main><div class="in" id="grid"></div><p class="empty" id="empty" hidden>No encontramos a nadie con ese nombre.</p><section class="sec ct"><h2>Cuerpo técnico</h2><div class="grid4"><div class="p"><div class="i">MB</div><div><div style="font-size:14px">María</div><div class="a">Boloquy</div><div class="r">Directora técnica</div></div></div><div class="p"><div class="i">MQ</div><div><div style="font-size:14px">Mariano</div><div class="a">Quevedo</div><div class="r">Director técnico</div></div></div><div class="p"><div class="i">PF</div><div><div style="font-size:14px">Pamela</div><div class="a">Flores</div><div class="r">Preparadora física</div></div></div><div class="p"><div class="i">JS</div><div><div style="font-size:14px">Janina</div><div class="a">Spinsanti</div><div class="r">Preparadora física</div></div></div></div></section></main>
 <footer>POR LOS SUEÑOS. JUNTAS TODO</footer>
 
 <style>
