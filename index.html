@@ -21,48 +21,46 @@ button,input{font:inherit}
 <body>
 
 <style>
-.hero{background:linear-gradient(180deg,rgba(4,40,89,.55),var(--az) 92%),url(assets/fondo01.jpg) center/cover;color:#fff;padding:28px 20px 34px}
-.hero .in{max-width:1180px;margin:auto}
-.club{display:flex;align-items:center;gap:14px}
-.club img{height:58px}
-.club div{font-family:Georama;letter-spacing:2px;font-size:13px;line-height:1.2;border-left:1.5px solid #fff;padding-left:14px}
-.club b{display:block;font-weight:900;font-size:18px}
-h1{font-family:Georama;font-weight:900;font-size:clamp(34px,7vw,58px);line-height:1;margin:34px 0 8px;text-transform:uppercase}
-.sub{font-size:18px;opacity:.9;margin:0}
-.camp{display:inline-block;margin-top:14px;background:#fff;color:var(--az);border-radius:6px;padding:4px 10px;font-weight:600;font-size:14px}
-.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.tools input{flex:1 1 260px;height:50px;border-radius:10px;border:0;padding:0 16px;font-size:17px;color:var(--az)}
+body{background:#021c40}
+.hero{background:linear-gradient(90deg,#021c40 30%,rgba(2,28,64,.45)),url(assets/fondo01.jpg) center/cover;color:#fff;padding:30px 20px 30px}
+.hero .in,main .in{max-width:1180px;margin:auto}
+.club{display:flex;align-items:center;gap:12px;font-family:Georama;letter-spacing:2px;font-size:12px;line-height:1.2}
+.club img{height:46px}.club b{display:block;font-weight:900;font-size:16px}
+h1{font-family:Georama;font-weight:900;font-size:clamp(40px,8vw,68px);line-height:.95;margin:26px 0 4px;text-transform:uppercase}
+.sub{font-family:Georama;letter-spacing:4px;font-size:clamp(14px,2.4vw,20px);text-transform:uppercase;margin:0}
+.how{margin:12px 0 0;opacity:.85}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.tools input{flex:1 1 280px;max-width:420px;height:48px;border-radius:24px;border:0;padding:0 20px;font-size:16px;color:var(--az)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{height:44px;padding:0 16px;border-radius:22px;border:1.5px solid rgba(255,255,255,.7);background:transparent;color:#fff;font-weight:600;cursor:pointer}
+.chips button{height:48px;padding:0 18px;border-radius:24px;border:1.5px solid rgba(255,255,255,.5);background:transparent;color:#fff;font-weight:600;cursor:pointer}
 .chips button.on{background:#fff;color:var(--az)}
+main{padding:10px 20px 40px;color:#fff}
+.sec h2{font-family:Georama;font-weight:900;font-size:20px;letter-spacing:3px;text-transform:uppercase;margin:26px 0 14px;display:flex;gap:14px;align-items:center}
+.sec h2:after{content:"";flex:1;height:2px;background:rgba(255,255,255,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{position:relative;height:330px;border:0;padding:0;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#0b4aa0,#042859 70%);cursor:pointer;color:#fff;text-align:left;transition:transform .15s,box-shadow .15s}
+.card:hover,.card:focus-visible{transform:translateY(-4px);box-shadow:0 12px 26px rgba(0,0,0,.45);outline:2px solid #fff}
+.card .num{position:absolute;right:-6px;top:-18px;font-family:Georama;font-weight:900;font-size:170px;color:rgba(255,255,255,.12);line-height:1}
+.card img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:96%;max-width:none}
+.card .esc{height:38%;bottom:40%;opacity:.35}
+.card .t{position:absolute;left:0;right:0;bottom:0;padding:54px 16px 14px;background:linear-gradient(transparent,#021c40 70%)}
+.card .n{font-size:15px}.card .a{font-family:Georama;font-weight:900;font-size:25px;line-height:1;text-transform:uppercase}
+.card .l{font-size:13px;opacity:.75;letter-spacing:1px;margin-top:3px;text-transform:uppercase}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{height:250px}.card .num{font-size:120px}.card .a{font-size:18px}.card .n,.card .l{font-size:12px}.card .t{padding:40px 10px 10px}}
+.empty{padding:40px 0;text-align:center;opacity:.7}
+footer{background:#01142e;color:#fff;text-align:center;padding:22px;font-family:Georama;letter-spacing:2px;font-size:13px}
 </style>
 <header class="hero"><div class="in">
   <div class="club"><img src="assets/escudo_blanco.png" alt="Escudo de Talleres"><div>CLUB ATLÉTICO<b>TALLERES</b></div></div>
-  <h1>Cartillas 2026</h1>
-  <p class="sub">Reserva Femenina AFA · Buscá tu nombre, tocá tu cartilla y descargala con tu código.</p>
-  <span class="camp">★ Campeonas nacionales</span>
+  <h1>Plantel 2026</h1>
+  <p class="sub">Reserva Femenina AFA · Campeonas</p>
+  <p class="how">Buscá tu nombre, tocá tu foto y poné tu código para ver y descargar tu cartilla.</p>
   <div class="tools">
-    <input id="q" type="search" placeholder="Buscar por nombre, apellido o número" autocomplete="off" aria-label="Buscar jugadora">
+    <input id="q" type="search" placeholder="Buscá tu nombre o número" autocomplete="off" aria-label="Buscar jugadora">
     <div class="chips" id="chips"></div>
   </div>
 </div></header>
-
-<style>
-main{max-width:1180px;margin:auto;padding:26px 20px 40px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
-.card{border:0;padding:0;background:var(--gr);border-radius:12px;overflow:hidden;text-align:left;cursor:pointer;color:var(--az);display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
-.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 8px 20px rgba(4,40,89,.25);outline:none}
-.ph{aspect-ratio:54/72;background:#fff center/cover;position:relative}
-.ph.none{background:var(--az) url(assets/escudo_blanco.png) center/40% no-repeat}
-.ph i{position:absolute;left:8px;bottom:6px;font-style:normal;font-family:Georama;font-weight:900;font-size:34px;color:#fff;text-shadow:0 2px 8px rgba(4,40,89,.7);line-height:1}
-.card .t{padding:9px 11px 11px}
-.card .n{font-size:14px;line-height:1.2}
-.card .a{font-family:Georama;font-weight:900;font-size:16px;line-height:1.1;text-transform:uppercase}
-.card .l{font-size:13px;opacity:.7;margin-top:3px}
-.empty{padding:40px 0;text-align:center;opacity:.7}
-footer{background:var(--az);color:#fff;text-align:center;padding:22px;font-family:Georama;letter-spacing:2px;font-size:13px}
-</style>
-<main><div class="grid" id="grid"></div><p class="empty" id="empty" hidden>No encontramos a nadie con ese nombre.</p></main>
+<main><div class="in" id="grid"></div><p class="empty" id="empty" hidden>No encontramos a nadie con ese nombre.</p></main>
 <footer>POR LOS SUEÑOS. JUNTAS TODO</footer>
 
 <style>
@@ -70,7 +68,7 @@ footer{background:var(--az);color:#fff;text-align:center;padding:22px;font-famil
 .ov[hidden]{display:none}
 .box{background:#fff;border-radius:16px;width:min(420px,100%);overflow:hidden}
 .box .top{background:var(--az);color:#fff;display:flex;gap:14px;align-items:center;padding:16px}
-.box .top .ph{width:72px;flex:none;border-radius:8px}
+.box .top .ph{width:72px;flex:none;border-radius:8px;aspect-ratio:54/72;background-color:#0b4aa0}.box .top .ph.none{background:#0b4aa0 url(assets/escudo_blanco.png) center/55% no-repeat}
 .box .top .a{font-family:Georama;font-weight:900;font-size:22px;text-transform:uppercase;line-height:1.05}
 .box form{padding:18px 16px 16px}
 .box label{font-weight:600;display:block;margin-bottom:8px}
@@ -119,11 +117,12 @@ let J=[],linea='',cur=null,blobUrl=null;
 $('chips').innerHTML=LINEAS.map(([v,t])=>`<button data-v="${v}" class="${v===''?'on':''}">${t}</button>`).join('');
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;linea=b.dataset.v;for(const x of $('chips').children)x.classList.toggle('on',x===b);draw();});
 $('q').addEventListener('input',draw);
-function ph(j){return j.foto?`<div class="ph" style="background-image:url(f/${j.id}.jpg)"><i>${j.d}</i></div>`:`<div class="ph none"><i>${j.d}</i></div>`}
+function ph(j){return j.foto?`<div class="ph" style="background-image:url(f/${j.id}.webp);background-size:cover;background-position:top"></div>`:`<div class="ph none"></div>`}
 function draw(){
   const q=norm($('q').value.trim());
   const L=J.filter(j=>(!linea||j.l===linea)&&(!q||norm(j.n+' '+j.a+' '+j.d).includes(q)));
-  $('grid').innerHTML=L.map(j=>`<button class="card" data-id="${j.id}">${ph(j)}<div class="t"><div class="n">${esc(j.n)||'&nbsp;'}</div><div class="a">${esc(j.a)}</div><div class="l">${esc(j.l)}</div></div></button>`).join('');
+  const card=j=>`<button class="card" data-id="${j.id}"><div class="num">${j.d}</div>${j.foto?`<img src="f/${j.id}.webp" alt="" loading="lazy">`:`<img class="esc" src="assets/escudo_blanco.png" alt="">`}<div class="t"><div class="n">${esc(j.n)||'&nbsp;'}</div><div class="a">${esc(j.a)}</div><div class="l">${j.d} · ${esc(j.l)}</div></div></button>`;
+  $('grid').innerHTML=LINEAS.slice(1).map(([v,t])=>{const g=L.filter(j=>j.l===v).sort((x,y)=>x.d-y.d);return g.length?`<section class="sec"><h2>${t}</h2><div class="grid">${g.map(card).join('')}</div></section>`:''}).join('');
   $('empty').hidden=L.length>0;
 }
 $('grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openBox(J.find(j=>j.id===c.dataset.id));});
