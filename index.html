@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Cartillas 2026 · Reserva Femenina AFA · Talleres</title>
+<title>Cartillas 2026 · Fútbol Femenino · Talleres</title>
 <link rel="icon" href="assets/escudo.png">
 <style>
 @font-face{font-family:Georama;font-weight:900;src:url(assets/Georama-Black.ttf)}
@@ -55,17 +55,51 @@ main{padding:10px 20px 40px;color:#fff}
 .empty{padding:40px 0;text-align:center;opacity:.7}
 footer{background:#01142e;color:#fff;text-align:center;padding:22px;font-family:Georama;letter-spacing:2px;font-size:13px}
 </style>
-<header class="hero"><div class="in">
+<section id="home">
+<style>
+#home{min-height:100vh;background:linear-gradient(180deg,rgba(2,28,64,.55),#021c40 70%),url(assets/fondo01.jpg) center top/cover;color:#fff;padding:34px 20px 20px}
+#home .in{max-width:1180px;margin:auto}
+#home h1{font-size:clamp(44px,9vw,84px)}
+#home .sub{margin-bottom:28px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.cat{position:relative;display:block;height:clamp(300px,46vh,440px);border-radius:20px;overflow:hidden;background:linear-gradient(160deg,#0b4aa0,#042859 60%,#021c40);color:#fff;text-decoration:none;border:2px solid rgba(255,255,255,.18);transition:transform .2s,border-color .2s}
+.cat:hover,.cat:focus-visible{transform:translateY(-5px);border-color:#fff;outline:none}
+.cat .ppl{position:absolute;right:0;bottom:0;width:60%;height:92%;display:flex;justify-content:flex-end;align-items:flex-end}
+.cat .ppl img{height:100%;width:auto;max-width:none;margin-left:-24%;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}.cat .ppl img:first-child{margin-left:0}
+.cat .ppl img:nth-child(2){height:92%}.cat .ppl img:nth-child(1){height:84%}
+.cat .tx{position:absolute;left:0;top:0;bottom:0;width:58%;z-index:2;padding:26px;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(90deg,rgba(2,28,64,.9) 60%,transparent)}
+@media(max-width:600px){.cat .tx{width:72%}.cat .ppl{width:70%;height:80%}}
+.cat .k{font-family:Georama;letter-spacing:3px;font-size:13px;text-transform:uppercase;opacity:.85}
+.cat .t{font-family:Georama;font-weight:900;font-size:clamp(34px,5vw,54px);line-height:.92;text-transform:uppercase;margin:6px 0 10px}
+.cat .c{font-size:15px;opacity:.9}
+.cat .go{margin-top:16px;align-self:flex-start;background:#fff;color:#042859;font-weight:700;border-radius:24px;padding:10px 20px}
+</style>
+<div class="in">
   <div class="club"><img src="assets/escudo_blanco.png" alt="Escudo de Talleres"><div>CLUB ATLÉTICO<b>TALLERES</b></div></div>
-  <h1>Plantel 2026</h1>
-  <p class="sub">Reserva Femenina AFA · Campeonas</p>
+  <h1>Cartillas 2026</h1>
+  <p class="sub">Fútbol femenino · Elegí tu categoría</p>
+  <div class="cats">
+    <a class="cat" href="#reserva"><div class="ppl" id="pplR"></div><div class="tx"><div class="k">Torneo AFA</div><div class="t">Reserva<br>Femenina</div><div class="c">★ Campeonas nacionales</div><span class="go">Entrar →</span></div></a>
+    <a class="cat" href="#primera"><div class="ppl" id="pplP"></div><div class="tx"><div class="k">Liga Cordobesa</div><div class="t">Primera<br>Local</div><div class="c">★ Campeonas Clausura, Final Anual y Copa Córdoba</div><span class="go">Entrar →</span></div></a>
+  </div>
+  <main style="padding:10px 0 0"><section class="sec ct"><h2>Cuerpo técnico</h2><div class="grid4"><div class="p"><div class="i">MB</div><div><div style="font-size:14px">María</div><div class="a">Boloquy</div><div class="r">Directora técnica</div></div></div><div class="p"><div class="i">MQ</div><div><div style="font-size:14px">Mariano</div><div class="a">Quevedo</div><div class="r">Director técnico</div></div></div><div class="p"><div class="i">PF</div><div><div style="font-size:14px">Pamela</div><div class="a">Flores</div><div class="r">Preparadora física</div></div></div><div class="p"><div class="i">JS</div><div><div style="font-size:14px">Janina</div><div class="a">Spinsanti</div><div class="r">Preparadora física</div></div></div></div></section></main>
+</div>
+</section>
+<section id="cat" hidden>
+<header class="hero"><div class="in">
+  <a href="#" class="back">← Categorías</a>
+  <div class="club"><img src="assets/escudo_blanco.png" alt="Escudo de Talleres"><div>CLUB ATLÉTICO<b>TALLERES</b></div></div>
+  <h1 id="cTitle">Plantel 2026</h1>
+  <p class="sub" id="cSub"></p>
   <p class="how">Buscá tu nombre, tocá tu foto y poné el código del equipo para ver y descargar tu cartilla.</p>
   <div class="tools">
-    <input id="q" type="search" placeholder="Buscá tu nombre o número" autocomplete="off" aria-label="Buscar jugadora">
+    <input id="q" type="search" placeholder="Buscá tu nombre" autocomplete="off" aria-label="Buscar jugadora">
     <div class="chips" id="chips"></div>
   </div>
 </div></header>
+<style>.back{display:inline-block;color:#fff;text-decoration:none;font-weight:600;border:1.5px solid rgba(255,255,255,.5);border-radius:22px;padding:8px 16px;margin-bottom:18px}.back:hover{background:#fff;color:#042859}</style>
 <main><div class="in" id="grid"></div><p class="empty" id="empty" hidden>No encontramos a nadie con ese nombre.</p><section class="sec ct"><h2>Cuerpo técnico</h2><div class="grid4"><div class="p"><div class="i">MB</div><div><div style="font-size:14px">María</div><div class="a">Boloquy</div><div class="r">Directora técnica</div></div></div><div class="p"><div class="i">MQ</div><div><div style="font-size:14px">Mariano</div><div class="a">Quevedo</div><div class="r">Director técnico</div></div></div><div class="p"><div class="i">PF</div><div><div style="font-size:14px">Pamela</div><div class="a">Flores</div><div class="r">Preparadora física</div></div></div><div class="p"><div class="i">JS</div><div><div style="font-size:14px">Janina</div><div class="a">Spinsanti</div><div class="r">Preparadora física</div></div></div></div></section></main>
+</section>
 <footer>POR LOS SUEÑOS. JUNTAS TODO</footer>
 
 <style>
@@ -118,7 +152,8 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const LINEAS=[['','Todas'],['Arquera','Arqueras'],['Defensora','Defensoras'],['Mediocampista','Mediocampistas'],['Delantera','Delanteras']];
-let J=[],linea='',cur=null,blobUrl=null;
+let J=[],linea='',cur=null,blobUrl=null,CAT='';const DATA={};
+const CATS={reserva:{file:'jugadoras.json',title:'Reserva Femenina',sub:'Torneo AFA · Campeonas nacionales',tag:'Reserva'},primera:{file:'primera.json',title:'Primera Local',sub:'Liga Cordobesa · Campeonas Clausura, Final Anual y Copa Córdoba',tag:'Primera Local'}};
 $('chips').innerHTML=LINEAS.map(([v,t])=>`<button data-v="${v}" class="${v===''?'on':''}">${t}</button>`).join('');
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;linea=b.dataset.v;for(const x of $('chips').children)x.classList.toggle('on',x===b);draw();});
 $('q').addEventListener('input',draw);
@@ -126,8 +161,8 @@ function ph(j){return j.foto?`<div class="ph" style="background-image:url(f/${j.
 function draw(){
   const q=norm($('q').value.trim());
   const L=J.filter(j=>(!linea||j.l===linea)&&(!q||norm(j.n+' '+j.a+' '+j.d).includes(q)));
-  const card=j=>`<button class="card" data-id="${j.id}"><div class="num">${j.d}</div>${j.foto?`<img src="f/${j.id}.webp" alt="" loading="lazy">`:`<img class="esc" src="assets/escudo_blanco.png" alt="">`}<div class="t"><div class="n">${esc(j.n)||'&nbsp;'}</div><div class="a">${esc(j.a)}</div><div class="l">${j.d} · ${esc(j.l)}</div></div></button>`;
-  $('grid').innerHTML=LINEAS.slice(1).map(([v,t])=>{const g=L.filter(j=>j.l===v).sort((x,y)=>x.d-y.d);return g.length?`<section class="sec"><h2>${t}</h2><div class="grid">${g.map(card).join('')}</div></section>`:''}).join('');
+  const card=j=>`<button class="card" data-id="${j.id}"><div class="num">${j.d}</div>${j.foto?`<img src="f/${j.id}.webp" alt="" loading="lazy">`:`<img class="esc" src="assets/escudo_blanco.png" alt="">`}<div class="t"><div class="n">${esc(j.n)||'&nbsp;'}</div><div class="a">${esc(j.a)}</div><div class="l">${j.d?j.d+' · ':''}${esc(j.l)}</div></div></button>`;
+  $('grid').innerHTML=LINEAS.slice(1).map(([v,t])=>{const g=L.filter(j=>j.l===v).sort((x,y)=>((x.d||999)-(y.d||999))||x.a.localeCompare(y.a));return g.length?`<section class="sec"><h2>${t}</h2><div class="grid">${g.map(card).join('')}</div></section>`:''}).join('');
   $('empty').hidden=L.length>0;
 }
 $('grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openBox(J.find(j=>j.id===c.dataset.id));});
@@ -158,7 +193,7 @@ $('f').addEventListener('submit',async e=>{
 async function show(j,data){
   if(blobUrl)URL.revokeObjectURL(blobUrl);
   blobUrl=URL.createObjectURL(new Blob([data],{type:'application/pdf'}));
-  const fn=('Cartilla '+j.d+' - '+(j.n?j.n+' ':'')+j.a+'.pdf');
+  const fn='Cartilla '+(j.d?j.d+' - ':'')+(j.n?j.n+' ':'')+j.a+' - '+CATS[CAT].tag+'.pdf';
   $('dl').href=blobUrl;$('dl').download=fn;
   $('vName').textContent=(j.n?j.n+' ':'')+j.a;
   $('pages').innerHTML='';$('viewer').hidden=false;
@@ -172,7 +207,20 @@ async function show(j,data){
   }
 }
 $('close').onclick=()=>{$('viewer').hidden=true;$('pages').innerHTML='';};
-fetch('jugadoras.json').then(r=>r.json()).then(d=>{J=d;draw();}).catch(()=>{$('empty').hidden=false;$('empty').textContent='No se pudo cargar la lista. Recargá la página.';});
+async function load(k){if(!DATA[k])DATA[k]=await fetch(CATS[k].file).then(r=>r.json());return DATA[k];}
+function ppl(id,list,pick){$(id).innerHTML=pick.map(a=>list.find(j=>j.a===a&&j.foto)).filter(Boolean).map(j=>`<img src="f/${j.id}.webp" alt="">`).join('');}
+async function route(){
+  const k=location.hash.slice(1);
+  if(CATS[k]){
+    CAT=k;$('home').hidden=true;$('cat').hidden=false;$('cTitle').textContent=CATS[k].title;$('cSub').textContent=CATS[k].sub;
+    $('q').value='';linea='';for(const x of $('chips').children)x.classList.toggle('on',x.dataset.v==='');
+    try{J=await load(k);draw();}catch(_){J=[];$('grid').innerHTML='';$('empty').hidden=false;$('empty').textContent='No se pudo cargar la lista. Recargá la página.';}
+    window.scrollTo(0,0);
+  }else{$('cat').hidden=true;$('home').hidden=false;window.scrollTo(0,0);}
+}
+window.addEventListener('hashchange',route);route();
+load('reserva').then(d=>ppl('pplR',d,['Fenoglio','Schipper','Funes'])).catch(()=>{});
+load('primera').then(d=>ppl('pplP',d,['Badra','Bustos','Escudero'])).catch(()=>{});
 }
 </script>
 </body>
